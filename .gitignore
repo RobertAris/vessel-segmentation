@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# data, labels, weights and pictures never go into the repository
+*.pt
+*.pth
+*.npy
+*.npz
+*.png
+*.nrrd
+*.dcm
+weights/
+frames/
+data/
+results/
+*.csv
